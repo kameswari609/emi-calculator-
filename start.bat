@@ -29,7 +29,7 @@ node --version
 echo.
 
 REM Setup backend if needed
-if not exist "backend\venv" (
+if not exist "backend\venv312" (
     echo 📦 Setting up backend for the first time...
     cd backend
     call setup.bat

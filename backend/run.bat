@@ -4,7 +4,7 @@ REM EMI Calculator Backend Run Script (Windows)
 echo 🚀 Starting EMI Calculator Backend...
 
 REM Check if virtual environment exists
-if not exist "venv" (
+if not exist "venv312" (
     echo ❌ Virtual environment not found!
     echo Please run setup.bat first
     pause
@@ -12,7 +12,7 @@ if not exist "venv" (
 )
 
 REM Activate virtual environment
-call venv\Scripts\activate.bat
+call venv312\Scripts\activate.bat
 
 REM Start the server
 echo 🌐 Starting FastAPI server on http://localhost:8000
